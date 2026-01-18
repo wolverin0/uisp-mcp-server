@@ -1,0 +1,23 @@
+{
+  "chunk": {
+    "max_tokens": 900,
+    "min_tokens": 200,
+    "overlap_tokens": 80
+  },
+  "metadata": [
+    "source_filename",
+    "tag",
+    "path",
+    "operationId",
+    "section",
+    "version"
+  ],
+  "splitter": {
+    "strategy": "semantic_or_heading",
+    "heading_regex": "^(#|##|###|####|[A-Z][A-Za-z0-9 \\-/]{3,}\\:)$"
+  },
+  "filters": {
+    "by_tag_first": true,
+    "by_path_then_semantic": true
+  }
+}

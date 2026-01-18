@@ -1,0 +1,71 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UISP Agent Diagnosis Response",
+  "type": "object",
+  "required": [
+    "case_id",
+    "diagnosis",
+    "findings",
+    "recommendations"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "subscriber": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "siteId": {
+          "type": "string"
+        },
+        "plan": {
+          "type": "string"
+        },
+        "address": {
+          "type": "string"
+        }
+      }
+    },
+    "findings": {
+      "type": "object",
+      "properties": {
+        "outage": {
+          "type": "object"
+        },
+        "traffic": {
+          "type": "object"
+        },
+        "ap": {
+          "type": "object"
+        },
+        "rf": {
+          "type": "object"
+        },
+        "qos": {
+          "type": "object"
+        },
+        "logs": {
+          "type": "object"
+        }
+      }
+    },
+    "diagnosis": {
+      "type": "string"
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_actions": {
+      "type": "array"
+    },
+    "evidence": {
+      "type": "object"
+    }
+  }
+}
